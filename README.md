@@ -4,7 +4,8 @@ Hi, I’m Adarsh Gupta, a Full Stack Developer with a background in Information 
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/adarsh-gupta1114) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:guptaadarsh091@gmail.com) 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?logo=vercel&logoColor=white)](https://adarsh-gupta-portfolio.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/My_Portfolio-24292e?logo=githubpages&logoColor=white)](https://adarsh-gupta-portfolio.vercel.app/)
+
 
 
 # 💻 Tech Stack:
